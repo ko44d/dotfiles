@@ -23,8 +23,4 @@ link() {
 
 link ".vimrc"
 link ".zshrc"
-link ".claude/CLAUDE.md"
-link ".claude/rules/user-spec.md"
-link ".claude/rules/development.md"
-link ".claude/rules/go.md"
 link ".codex/AGENTS.md"
